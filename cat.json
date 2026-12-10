@@ -509,25 +509,11 @@
     "filterable": 1
     },
     {
-    "key": "hongguo_v1_0_7_ipv6_t123456789",
+    "key": "hongguo_2.2.5",
     "name": "红果短剧",
     "type": 3,
-    "api": "http://[2408:8266:725:7bf0:be24:11ff:fef3:a48f]:8787/hongguo.js",
-    "ext": "{\"proxy\":\"http://[2408:8266:725:7bf0:be24:11ff:fef3:a48f]:8787,http://192.168.1.9:8787\",\"token\":\"123456789\"}"
-    },
-    {
-    "key": "hongguo_2.2.5",
-    "name": "局网红果短剧",
-    "type": 3,
-    "api": "./js//hongguo.js",
+    "api": "./js//红果短剧.js",
     "ext": ""
-    },    
-    {
-    "key": "hongguo_v2_2_4_lan_t123456789",
-    "name": "综合红果短剧",
-    "type": 3,
-    "api": "https://hg.loven.indevs.in/hongguo.js",
-    "ext": "{\"proxy\": \"http://hg.catup.dynv6.net:8787,http://192.168.1.9:8787\", \"token\": \"123456789\", \"domain\": \"https://hg.loven.indevs.in\"}"
     },
     {
     "key": "cat_百度短剧[短]",
