@@ -43,6 +43,16 @@
     "quickSearch": 1,
     "genre": "shortdrama",
     "filterable": 1
+    },   
+    {
+    "key": "cat_TG盘搜",
+    "name": "TG盘搜",
+    "type": 3,
+    "api": "./js/cat_TG盘搜.js",
+    "searchable": 1,
+    "quickSearch": 1,
+    "genre": "shortdrama",
+    "filterable": 1
     },
     {
     "key": "cat_猎手APP",
@@ -518,6 +528,16 @@
     "filterable": 1
     },
     {
+    "key": "红果短剧_cat源",
+    "name": "红果短剧",
+    "type": 3,
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "api": "./js/cat_红果短剧.js",
+    "ext": ""
+    }, 
+    {
     "key": "cat_短剧聚合[短]",
     "name": "聚合短剧",
     "type": 3,
@@ -526,13 +546,6 @@
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1
-    },
-    {
-    "key": "hongguo_2.2.5",
-    "name": "红果短剧",
-    "type": 3,
-    "api": "./js/红果短剧.js",
-    "ext": ""
     },
     {
     "key": "cat_百度短剧[短]",
@@ -551,6 +564,16 @@
     "genre": "shortdrama",
     "categories": ["沙雕动漫","短剧","虾仁"],
     "changeable": 1
+    },
+    {
+    "key": "cat_短剧仓",
+    "name": "cat_短剧仓",
+    "type": 3,
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "api": "./js/cat_短剧仓.js",
+    "ext": ""
     }
     ],
     "parses": [
