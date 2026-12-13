@@ -45,16 +45,6 @@
     "filterable": 1
     },   
     {
-    "key": "cat_TG盘搜",
-    "name": "TG盘搜",
-    "type": 3,
-    "api": "./js/cat_TG盘搜.js",
-    "searchable": 1,
-    "quickSearch": 1,
-    "genre": "shortdrama",
-    "filterable": 1
-    },
-    {
     "key": "cat_猎手APP",
     "name": "猎手影视",
     "type": 3,
@@ -564,16 +554,6 @@
     "genre": "shortdrama",
     "categories": ["沙雕动漫","短剧","虾仁"],
     "changeable": 1
-    },
-    {
-    "key": "cat_短剧仓",
-    "name": "cat_短剧仓",
-    "type": 3,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "api": "./js/cat_短剧仓.js",
-    "ext": ""
     }
     ],
     "parses": [
