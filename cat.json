@@ -24,7 +24,26 @@
     "genre": "shortdrama",
     "filterable": 1
     },
-    
+    {
+    "key": "cat_骚火电影",
+    "name": "烧火电影",
+    "type": 3,
+    "api": "./js/cat_骚火电影.js",
+    "searchable": 1,
+    "quickSearch": 1,
+    "genre": "shortdrama",
+    "filterable": 1
+    },
+    {
+    "key": "4kcz_CZZY_cat源",
+    "name": "厂长影视",
+    "type": 3,
+    "api": "./js/cat_厂长资源.js",
+    "searchable": 1,
+    "quickSearch": 1,
+    "genre": "shortdrama",
+    "filterable": 1
+    },
     {
     "key": "cat_猎手APP",
     "name": "猎手影视",
